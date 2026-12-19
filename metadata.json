@@ -1,0 +1,6 @@
+{
+  "name": "রয়েল ফেল্ট — ভার্চুয়াল ক্যাসিনো লাউঞ্জ",
+  "description": "বিনোদনমূলক ভার্চুয়াল কয়েন ক্যাসিনো অ্যাপ: ব্ল্যাকজ্যাক ২১, ইউরোপীয় রুলেট, স্লট ৭৭৭ এবং হাই-লো ডাইস।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
